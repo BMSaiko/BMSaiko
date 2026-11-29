@@ -1,50 +1,50 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T14:11:52+00:00",
+  "generated_at": "2026-11-29T14:15:06+00:00",
   "login": "BMSaiko",
   "name": "Bruno Silva",
   "bio": "",
   "stats": {
-    "commits_year": 1588,
+    "commits_year": 1627,
     "repos_public": 26,
     "stars": 2,
-    "contributions_year": 5187
+    "contributions_year": 5415
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 8814276,
-      "percent": 35.8,
+      "bytes": 8829092,
+      "percent": 35.2,
       "color": "#f1e05a"
     },
     {
       "name": "Java",
       "bytes": 5059819,
-      "percent": 20.5,
+      "percent": 20.2,
       "color": "#b07219"
     },
     {
       "name": "TypeScript",
-      "bytes": 2200653,
+      "bytes": 2227668,
       "percent": 8.9,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "bytes": 1940383,
-      "percent": 7.9,
+      "bytes": 2073156,
+      "percent": 8.3,
       "color": "#3572A5"
     },
     {
       "name": "CSS",
       "bytes": 1703394,
-      "percent": 6.9,
+      "percent": 6.8,
       "color": "#663399"
     },
     {
       "name": "SCSS",
       "bytes": 1372385,
-      "percent": 5.6,
+      "percent": 5.5,
       "color": "#c6538c"
     },
     {
@@ -56,41 +56,11 @@
     {
       "name": "PHP",
       "bytes": 663211,
-      "percent": 2.7,
+      "percent": 2.6,
       "color": "#4F5D95"
     }
   ],
   "calendar": [
-    [
-      {
-        "date": "2025-11-23",
-        "count": 0
-      },
-      {
-        "date": "2025-11-24",
-        "count": 0
-      },
-      {
-        "date": "2025-11-25",
-        "count": 0
-      },
-      {
-        "date": "2025-11-26",
-        "count": 0
-      },
-      {
-        "date": "2025-11-27",
-        "count": 0
-      },
-      {
-        "date": "2025-11-28",
-        "count": 0
-      },
-      {
-        "date": "2025-11-29",
-        "count": 0
-      }
-    ],
     [
       {
         "date": "2025-11-30",
@@ -1644,11 +1614,17 @@
       },
       {
         "date": "2026-11-27",
-        "count": 239
+        "count": 242
       },
       {
         "date": "2026-11-28",
-        "count": 1
+        "count": 174
+      }
+    ],
+    [
+      {
+        "date": "2026-11-29",
+        "count": 52
       }
     ]
   ],
@@ -1667,11 +1643,11 @@
         0,
         0,
         0,
-        18,
+        5,
         0,
         0,
-        0,
-        82
+        2,
+        93
       ]
     },
     {
@@ -1691,8 +1667,8 @@
         0,
         0,
         0,
-        0,
-        100
+        17,
+        83
       ]
     },
     {
@@ -1713,22 +1689,22 @@
         2,
         0,
         0,
-        0
+        1
       ]
     }
   ],
   "recent": [
     {
-      "name": "FoodLister",
-      "pushed_at": "2026-11-27"
-    },
-    {
       "name": "kaizen-flow",
-      "pushed_at": "2026-11-27"
+      "pushed_at": "2026-11-29"
     },
     {
       "name": "portfolio",
-      "pushed_at": "2026-11-03"
+      "pushed_at": "2026-11-29"
+    },
+    {
+      "name": "FoodLister",
+      "pushed_at": "2026-11-28"
     },
     {
       "name": "plant-floor-management",
