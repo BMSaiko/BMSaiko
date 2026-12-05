@@ -31,5 +31,5 @@ a{cursor:pointer}a:hover .card,a:focus .card{stroke:var(--ac);stroke-width:2}a:h
 <circle class="pt" cx="228.4" cy="116.0" r="4"><title>semana -2: 0 commits</title></circle>
 <circle class="pt" cx="252.2" cy="116.0" r="4"><title>semana -1: 0 commits</title></circle>
 <circle class="pt" cx="276.0" cy="92.0" r="4"><title>semana 0: 100 commits</title></circle>
-<text class="mut sm" x="14" y="136">Python · ★ 0</text></a>
+<text class="mut sm" x="14" y="136">Rust · ★ 0</text></a>
 </svg>
