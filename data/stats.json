@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T14:21:54+00:00",
+  "generated_at": "2026-12-06T14:24:51+00:00",
   "login": "BMSaiko",
   "name": "Bruno Silva",
   "bio": "",
   "stats": {
-    "commits_year": 1741,
+    "commits_year": 1775,
     "repos_public": 26,
     "stars": 2,
-    "contributions_year": 5957
+    "contributions_year": 6282
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 8777540,
-      "percent": 34.4,
+      "bytes": 8775745,
+      "percent": 34.3,
       "color": "#f1e05a"
     },
     {
@@ -25,14 +25,14 @@
     },
     {
       "name": "TypeScript",
-      "bytes": 2227919,
+      "bytes": 2227709,
       "percent": 8.7,
       "color": "#3178c6"
     },
     {
       "name": "Rust",
-      "bytes": 1819614,
-      "percent": 7.1,
+      "bytes": 2101340,
+      "percent": 8.2,
       "color": "#dea584"
     },
     {
@@ -49,8 +49,8 @@
     },
     {
       "name": "Python",
-      "bytes": 1032323,
-      "percent": 4.0,
+      "bytes": 794524,
+      "percent": 3.1,
       "color": "#3572A5"
     },
     {
@@ -61,36 +61,6 @@
     }
   ],
   "calendar": [
-    [
-      {
-        "date": "2025-11-30",
-        "count": 0
-      },
-      {
-        "date": "2025-12-01",
-        "count": 0
-      },
-      {
-        "date": "2025-12-02",
-        "count": 0
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0
-      },
-      {
-        "date": "2025-12-04",
-        "count": 0
-      },
-      {
-        "date": "2025-12-05",
-        "count": 0
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0
-      }
-    ],
     [
       {
         "date": "2025-12-07",
@@ -1624,7 +1594,7 @@
     [
       {
         "date": "2026-11-29",
-        "count": 174
+        "count": 175
       },
       {
         "date": "2026-11-30",
@@ -1648,7 +1618,13 @@
       },
       {
         "date": "2026-12-05",
-        "count": 39
+        "count": 246
+      }
+    ],
+    [
+      {
+        "date": "2026-12-06",
+        "count": 117
       }
     ]
   ],
@@ -1669,8 +1645,8 @@
         5,
         0,
         0,
-        0,
-        95,
+        2,
+        93,
         0
       ]
     },
@@ -1712,15 +1688,15 @@
         2,
         0,
         0,
-        0,
-        1
+        1,
+        0
       ]
     }
   ],
   "recent": [
     {
       "name": "kaizen-flow",
-      "pushed_at": "2026-12-05"
+      "pushed_at": "2026-12-06"
     },
     {
       "name": "portfolio",
