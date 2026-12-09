@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T16:42:28+00:00",
+  "generated_at": "2026-12-09T18:57:24+00:00",
   "login": "BMSaiko",
   "name": "Bruno Silva",
   "bio": "",
   "stats": {
-    "commits_year": 1782,
+    "commits_year": 1787,
     "repos_public": 26,
     "stars": 2,
-    "contributions_year": 6378
+    "contributions_year": 6447
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 8778457,
+      "bytes": 8778625,
       "percent": 34.3,
       "color": "#f1e05a"
     },
@@ -31,8 +31,8 @@
     },
     {
       "name": "Rust",
-      "bytes": 2119440,
-      "percent": 8.3,
+      "bytes": 2184543,
+      "percent": 8.5,
       "color": "#dea584"
     },
     {
@@ -49,8 +49,8 @@
     },
     {
       "name": "Python",
-      "bytes": 785996,
-      "percent": 3.1,
+      "bytes": 743562,
+      "percent": 2.9,
       "color": "#3572A5"
     },
     {
@@ -1632,7 +1632,11 @@
       },
       {
         "date": "2026-12-08",
-        "count": 4
+        "count": 64
+      },
+      {
+        "date": "2026-12-09",
+        "count": 9
       }
     ]
   ],
@@ -1653,8 +1657,8 @@
         0,
         0,
         0,
-        42,
-        53,
+        47,
+        48,
         0
       ]
     },
@@ -1675,8 +1679,8 @@
         0,
         0,
         0,
-        10,
-        90
+        15,
+        85
       ]
     },
     {
@@ -1704,7 +1708,7 @@
   "recent": [
     {
       "name": "kaizen-flow",
-      "pushed_at": "2026-12-07"
+      "pushed_at": "2026-12-09"
     },
     {
       "name": "portfolio",
