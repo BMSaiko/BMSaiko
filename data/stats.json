@@ -1,44 +1,44 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T12:41:31+00:00",
+  "generated_at": "2026-12-22T18:53:31+00:00",
   "login": "BMSaiko",
   "name": "Bruno Silva",
   "bio": "",
   "stats": {
-    "commits_year": 2063,
-    "repos_public": 26,
+    "commits_year": 2100,
+    "repos_public": 27,
     "stars": 2,
-    "contributions_year": 7765
+    "contributions_year": 7841
   },
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 8667989,
-      "percent": 32.5,
+      "percent": 32.1,
       "color": "#f1e05a"
     },
     {
       "name": "Java",
       "bytes": 5059819,
-      "percent": 19.0,
+      "percent": 18.7,
       "color": "#b07219"
     },
     {
       "name": "Rust",
-      "bytes": 3938543,
-      "percent": 14.8,
+      "bytes": 3976342,
+      "percent": 14.7,
       "color": "#dea584"
     },
     {
       "name": "TypeScript",
       "bytes": 2232435,
-      "percent": 8.4,
+      "percent": 8.3,
       "color": "#3178c6"
     },
     {
       "name": "CSS",
       "bytes": 1703394,
-      "percent": 6.4,
+      "percent": 6.3,
       "color": "#663399"
     },
     {
@@ -1362,11 +1362,11 @@
       },
       {
         "date": "2026-10-20",
-        "count": 53
+        "count": 52
       },
       {
         "date": "2026-10-21",
-        "count": 48
+        "count": 47
       },
       {
         "date": "2026-10-22",
@@ -1392,7 +1392,7 @@
       },
       {
         "date": "2026-10-27",
-        "count": 96
+        "count": 95
       },
       {
         "date": "2026-10-28",
@@ -1632,7 +1632,7 @@
       },
       {
         "date": "2026-12-22",
-        "count": 10
+        "count": 89
       }
     ]
   ],
@@ -1703,20 +1703,20 @@
   ],
   "recent": [
     {
-      "name": "FoodLister",
-      "pushed_at": "2026-12-21"
+      "name": "BMSaiko.github.io",
+      "pushed_at": "2026-12-22"
     },
     {
       "name": "kaizen-flow",
+      "pushed_at": "2026-12-22"
+    },
+    {
+      "name": "FoodLister",
       "pushed_at": "2026-12-21"
     },
     {
       "name": "pap-gym",
       "pushed_at": "2026-12-15"
-    },
-    {
-      "name": "portfolio",
-      "pushed_at": "2026-11-29"
     }
   ]
 }

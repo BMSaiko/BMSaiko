@@ -1,6 +1,7 @@
 {
   "login": "BMSaiko",
   "bio": "Software engineering student @ ISEP. Builds tools, apps and agents.",
+  "website": "https://bmsaiko.github.io",
   "badges": ["TypeScript", "Rust", "Python", "Next.js", "Tauri", "Supabase"],
   "featured": [
     {"name": "FoodLister", "description": "Aplicação web para listar e gerir receitas e ingredientes."},
