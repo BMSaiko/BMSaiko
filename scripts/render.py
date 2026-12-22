@@ -333,11 +333,13 @@ def render_terminal(s, cfg):
 
 # ---------------------------------------------------------------- README
 
-def render_readme(s):
+def render_readme(s, website=""):
     login = s["login"]
     lines = []
     if s["bio"]:
         lines += [md(s["bio"]), ""]
+    if website:
+        lines += ["[%s](%s)" % (website.removeprefix("https://"), website), ""]
     lines += ["![Terminal do perfil](assets/terminal.svg)", ""]
     cards = ["[![%s](assets/card-%d.svg)](%s)" % (md(it["name"], 100), i + 1, repo_url(login, it["name"]))
              for i, it in enumerate(s["featured"])]
@@ -395,6 +397,7 @@ def validate(s):
 
 
 BADGE_RE = re.compile(r"^[A-Za-z0-9 .+#_/-]{1,24}$")
+SITE_RE = re.compile(r"^https://[a-z0-9.-]{1,80}$")
 
 
 def check_cfg(cfg):
@@ -405,7 +408,10 @@ def check_cfg(cfg):
         raise RenderError("config inválida")
     if not all(isinstance(b, str) and BADGE_RE.match(b) for b in badges):
         raise RenderError("config inválida: badges")
-    return {"bio": collect.clean(bio, 200), "badges": badges}
+    website = cfg.get("website", "")
+    if not isinstance(website, str) or (website and not SITE_RE.match(website)):
+        raise RenderError("config inválida: website")
+    return {"bio": collect.clean(bio, 200), "badges": badges, "website": website}
 
 
 def render_all(s, cfg=None):
@@ -417,7 +423,7 @@ def render_all(s, cfg=None):
         "assets/terminal.svg": terminal,
         **{"assets/card-%d.svg" % (i + 1): render_card(it, s["login"]) for i, it in enumerate(s["featured"])},
         "assets/heading-destaques.svg": render_heading("destaques"),
-        "README.md": render_readme(s),
+        "README.md": render_readme(s, cfg["website"]),
         "index.html": render_page(s, th),
     }
 
