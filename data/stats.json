@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T17:56:24+00:00",
+  "generated_at": "2026-12-23T17:56:55+00:00",
   "login": "BMSaiko",
   "name": "Bruno Silva",
   "bio": "",
   "stats": {
-    "commits_year": 2153,
+    "commits_year": 2160,
     "repos_public": 21,
     "stars": 2,
-    "contributions_year": 7973
+    "contributions_year": 7980
   },
   "languages": [
     {
@@ -1636,7 +1636,7 @@
       },
       {
         "date": "2026-12-23",
-        "count": 63
+        "count": 70
       }
     ]
   ],
@@ -1701,26 +1701,26 @@
         1,
         0,
         0,
-        0
+        1
       ]
     }
   ],
   "recent": [
     {
-      "name": "airline-management-v1",
+      "name": "portfolio",
       "pushed_at": "2026-12-23"
     },
     {
-      "name": "kaizen-flow",
+      "name": "plant-floor-management",
       "pushed_at": "2026-12-23"
     },
     {
-      "name": "FoodLister",
+      "name": "airport-campus-network",
       "pushed_at": "2026-12-23"
     },
     {
-      "name": "BMSaiko.github.io",
-      "pushed_at": "2026-12-22"
+      "name": "pap-gym",
+      "pushed_at": "2026-12-23"
     }
   ]
 }
