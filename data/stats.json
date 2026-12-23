@@ -1,63 +1,63 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T12:18:25+00:00",
+  "generated_at": "2026-12-23T17:56:24+00:00",
   "login": "BMSaiko",
   "name": "Bruno Silva",
   "bio": "",
   "stats": {
-    "commits_year": 2150,
-    "repos_public": 27,
+    "commits_year": 2153,
+    "repos_public": 21,
     "stars": 2,
-    "contributions_year": 7940
+    "contributions_year": 7973
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 8667283,
-      "percent": 32.1,
+      "bytes": 4477946,
+      "percent": 23.4,
       "color": "#f1e05a"
     },
     {
       "name": "Java",
-      "bytes": 5059819,
-      "percent": 18.8,
+      "bytes": 4022734,
+      "percent": 21.0,
       "color": "#b07219"
     },
     {
       "name": "Rust",
-      "bytes": 3924931,
-      "percent": 14.6,
+      "bytes": 3988415,
+      "percent": 20.8,
       "color": "#dea584"
     },
     {
       "name": "TypeScript",
       "bytes": 2250313,
-      "percent": 8.3,
+      "percent": 11.8,
       "color": "#3178c6"
     },
     {
       "name": "CSS",
-      "bytes": 1703394,
-      "percent": 6.3,
+      "bytes": 1002205,
+      "percent": 5.2,
       "color": "#663399"
     },
     {
       "name": "SCSS",
-      "bytes": 1376857,
-      "percent": 5.1,
+      "bytes": 704307,
+      "percent": 3.7,
       "color": "#c6538c"
     },
     {
-      "name": "C",
-      "bytes": 666296,
-      "percent": 2.5,
-      "color": "#555555"
-    },
-    {
       "name": "PHP",
-      "bytes": 663211,
+      "bytes": 476745,
       "percent": 2.5,
       "color": "#4F5D95"
+    },
+    {
+      "name": "C",
+      "bytes": 416690,
+      "percent": 2.2,
+      "color": "#555555"
     }
   ],
   "calendar": [
@@ -1636,14 +1636,14 @@
       },
       {
         "date": "2026-12-23",
-        "count": 30
+        "count": 63
       }
     ]
   ],
   "featured": [
     {
       "name": "FoodLister",
-      "description": "Aplicação web para listar e gerir receitas e ingredientes.",
+      "description": "Restaurant discovery and shared lists: map, roulette, group meals and subscriptions",
       "url": "https://github.com/BMSaiko/FoodLister",
       "stars": 1,
       "language": "TypeScript",
@@ -1685,7 +1685,7 @@
     },
     {
       "name": "portfolio",
-      "description": "Portefólio pessoal com mundos interativos.",
+      "description": "Index of Bruno Silva's 14 academic projects, with a documentation audit",
       "url": "https://github.com/BMSaiko/portfolio",
       "stars": 1,
       "language": "",
@@ -1707,20 +1707,20 @@
   ],
   "recent": [
     {
+      "name": "airline-management-v1",
+      "pushed_at": "2026-12-23"
+    },
+    {
       "name": "kaizen-flow",
       "pushed_at": "2026-12-23"
     },
     {
       "name": "FoodLister",
-      "pushed_at": "2026-12-22"
+      "pushed_at": "2026-12-23"
     },
     {
       "name": "BMSaiko.github.io",
       "pushed_at": "2026-12-22"
-    },
-    {
-      "name": "pap-gym",
-      "pushed_at": "2026-12-15"
     }
   ]
 }
