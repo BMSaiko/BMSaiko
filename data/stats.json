@@ -1,38 +1,38 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T17:56:55+00:00",
+  "generated_at": "2026-12-24T12:26:53+00:00",
   "login": "BMSaiko",
   "name": "Bruno Silva",
   "bio": "",
   "stats": {
-    "commits_year": 2160,
+    "commits_year": 2192,
     "repos_public": 21,
     "stars": 2,
-    "contributions_year": 7980
+    "contributions_year": 8058
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 4477946,
-      "percent": 23.4,
+      "bytes": 4478242,
+      "percent": 23.3,
       "color": "#f1e05a"
     },
     {
-      "name": "Java",
-      "bytes": 4022734,
-      "percent": 21.0,
-      "color": "#b07219"
+      "name": "Rust",
+      "bytes": 4092182,
+      "percent": 21.3,
+      "color": "#dea584"
     },
     {
-      "name": "Rust",
-      "bytes": 3988415,
-      "percent": 20.8,
-      "color": "#dea584"
+      "name": "Java",
+      "bytes": 4024406,
+      "percent": 20.9,
+      "color": "#b07219"
     },
     {
       "name": "TypeScript",
       "bytes": 2250313,
-      "percent": 11.8,
+      "percent": 11.7,
       "color": "#3178c6"
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "name": "SCSS",
-      "bytes": 704307,
+      "bytes": 704591,
       "percent": 3.7,
       "color": "#c6538c"
     },
@@ -1636,7 +1636,11 @@
       },
       {
         "date": "2026-12-23",
-        "count": 70
+        "count": 105
+      },
+      {
+        "date": "2026-12-24",
+        "count": 43
       }
     ]
   ],
@@ -1655,11 +1659,11 @@
         0,
         0,
         0,
-        15,
-        48,
+        18,
+        45,
         0,
-        0,
-        37
+        8,
+        29
       ]
     },
     {
@@ -1707,19 +1711,19 @@
   ],
   "recent": [
     {
-      "name": "portfolio",
-      "pushed_at": "2026-12-23"
+      "name": "kaizen-flow",
+      "pushed_at": "2026-12-24"
     },
     {
-      "name": "plant-floor-management",
-      "pushed_at": "2026-12-23"
-    },
-    {
-      "name": "airport-campus-network",
-      "pushed_at": "2026-12-23"
+      "name": "FoodLister",
+      "pushed_at": "2026-12-24"
     },
     {
       "name": "pap-gym",
+      "pushed_at": "2026-12-23"
+    },
+    {
+      "name": "BMSaiko.github.io",
       "pushed_at": "2026-12-23"
     }
   ]
