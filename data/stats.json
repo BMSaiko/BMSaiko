@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T12:26:53+00:00",
+  "generated_at": "2026-12-25T12:12:25+00:00",
   "login": "BMSaiko",
   "name": "Bruno Silva",
   "bio": "",
   "stats": {
-    "commits_year": 2192,
+    "commits_year": 2199,
     "repos_public": 21,
     "stars": 2,
-    "contributions_year": 8058
+    "contributions_year": 8099
   },
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 4478242,
-      "percent": 23.3,
+      "percent": 23.2,
       "color": "#f1e05a"
     },
     {
       "name": "Rust",
-      "bytes": 4092182,
-      "percent": 21.3,
+      "bytes": 4150818,
+      "percent": 21.5,
       "color": "#dea584"
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "name": "TypeScript",
-      "bytes": 2250313,
+      "bytes": 2250430,
       "percent": 11.7,
       "color": "#3178c6"
     },
@@ -1640,7 +1640,11 @@
       },
       {
         "date": "2026-12-24",
-        "count": 43
+        "count": 83
+      },
+      {
+        "date": "2026-12-25",
+        "count": 1
       }
     ]
   ],
@@ -1659,8 +1663,8 @@
         0,
         0,
         0,
-        18,
-        45,
+        53,
+        10,
         0,
         8,
         29
@@ -1712,7 +1716,7 @@
   "recent": [
     {
       "name": "kaizen-flow",
-      "pushed_at": "2026-12-24"
+      "pushed_at": "2026-12-25"
     },
     {
       "name": "FoodLister",
