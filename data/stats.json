@@ -1,38 +1,38 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T12:12:25+00:00",
+  "generated_at": "2026-12-26T11:40:28+00:00",
   "login": "BMSaiko",
   "name": "Bruno Silva",
   "bio": "",
   "stats": {
-    "commits_year": 2199,
+    "commits_year": 2227,
     "repos_public": 21,
     "stars": 2,
-    "contributions_year": 8099
+    "contributions_year": 8185
   },
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 4478242,
-      "percent": 23.2,
+      "percent": 23.1,
       "color": "#f1e05a"
     },
     {
       "name": "Rust",
-      "bytes": 4150818,
-      "percent": 21.5,
+      "bytes": 4256880,
+      "percent": 21.9,
       "color": "#dea584"
     },
     {
       "name": "Java",
       "bytes": 4024406,
-      "percent": 20.9,
+      "percent": 20.7,
       "color": "#b07219"
     },
     {
       "name": "TypeScript",
-      "bytes": 2250430,
-      "percent": 11.7,
+      "bytes": 2250393,
+      "percent": 11.6,
       "color": "#3178c6"
     },
     {
@@ -44,7 +44,7 @@
     {
       "name": "SCSS",
       "bytes": 704591,
-      "percent": 3.7,
+      "percent": 3.6,
       "color": "#c6538c"
     },
     {
@@ -56,7 +56,7 @@
     {
       "name": "C",
       "bytes": 416690,
-      "percent": 2.2,
+      "percent": 2.1,
       "color": "#555555"
     }
   ],
@@ -1644,7 +1644,11 @@
       },
       {
         "date": "2026-12-25",
-        "count": 1
+        "count": 60
+      },
+      {
+        "date": "2026-12-26",
+        "count": 27
       }
     ]
   ],
@@ -1663,8 +1667,8 @@
         0,
         0,
         0,
-        53,
-        10,
+        63,
+        0,
         0,
         8,
         29
@@ -1716,11 +1720,11 @@
   "recent": [
     {
       "name": "kaizen-flow",
-      "pushed_at": "2026-12-25"
+      "pushed_at": "2026-12-26"
     },
     {
       "name": "FoodLister",
-      "pushed_at": "2026-12-24"
+      "pushed_at": "2026-12-25"
     },
     {
       "name": "pap-gym",
