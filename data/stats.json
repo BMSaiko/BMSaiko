@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T13:31:15+00:00",
+  "generated_at": "2026-12-30T12:49:57+00:00",
   "login": "BMSaiko",
   "name": "Bruno Silva",
   "bio": "",
   "stats": {
-    "commits_year": 3277,
+    "commits_year": 3308,
     "repos_public": 21,
     "stars": 2,
-    "contributions_year": 10514
+    "contributions_year": 10707
   },
   "languages": [
     {
@@ -18,16 +18,16 @@
       "color": "#f1e05a"
     },
     {
+      "name": "Rust",
+      "bytes": 4029527,
+      "percent": 21.0,
+      "color": "#dea584"
+    },
+    {
       "name": "Java",
       "bytes": 4024406,
       "percent": 21.0,
       "color": "#b07219"
-    },
-    {
-      "name": "Rust",
-      "bytes": 4011390,
-      "percent": 20.9,
-      "color": "#dea584"
     },
     {
       "name": "TypeScript",
@@ -1534,7 +1534,7 @@
     [
       {
         "date": "2026-12-06",
-        "count": 143
+        "count": 144
       },
       {
         "date": "2026-12-07",
@@ -1550,7 +1550,7 @@
       },
       {
         "date": "2026-12-10",
-        "count": 256
+        "count": 260
       },
       {
         "date": "2026-12-11",
@@ -1558,7 +1558,7 @@
       },
       {
         "date": "2026-12-12",
-        "count": 232
+        "count": 234
       }
     ],
     [
@@ -1576,11 +1576,11 @@
       },
       {
         "date": "2026-12-16",
-        "count": 251
+        "count": 252
       },
       {
         "date": "2026-12-17",
-        "count": 138
+        "count": 140
       },
       {
         "date": "2026-12-18",
@@ -1632,7 +1632,11 @@
       },
       {
         "date": "2026-12-29",
-        "count": 56
+        "count": 168
+      },
+      {
+        "date": "2026-12-30",
+        "count": 71
       }
     ]
   ],
@@ -1650,8 +1654,8 @@
         0,
         0,
         0,
-        10,
-        53,
+        15,
+        48,
         0,
         0,
         37,
@@ -1696,18 +1700,18 @@
         1,
         0,
         0,
-        0,
-        1
+        1,
+        0
       ]
     }
   ],
   "recent": [
     {
-      "name": "FoodLister",
-      "pushed_at": "2026-12-29"
+      "name": "kaizen-flow",
+      "pushed_at": "2026-12-30"
     },
     {
-      "name": "kaizen-flow",
+      "name": "FoodLister",
       "pushed_at": "2026-12-29"
     },
     {
