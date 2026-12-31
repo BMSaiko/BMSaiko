@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T12:49:57+00:00",
+  "generated_at": "2026-12-31T13:05:42+00:00",
   "login": "BMSaiko",
   "name": "Bruno Silva",
   "bio": "",
   "stats": {
-    "commits_year": 3308,
+    "commits_year": 3316,
     "repos_public": 21,
     "stars": 2,
-    "contributions_year": 10707
+    "contributions_year": 10784
   },
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 4478242,
-      "percent": 23.4,
+      "percent": 23.3,
       "color": "#f1e05a"
     },
     {
       "name": "Rust",
-      "bytes": 4029527,
-      "percent": 21.0,
+      "bytes": 4060732,
+      "percent": 21.1,
       "color": "#dea584"
     },
     {
@@ -1636,7 +1636,11 @@
       },
       {
         "date": "2026-12-30",
-        "count": 71
+        "count": 98
+      },
+      {
+        "date": "2026-12-31",
+        "count": 50
       }
     ]
   ],
@@ -1654,11 +1658,11 @@
         0,
         0,
         0,
-        15,
-        48,
+        18,
+        45,
         0,
-        0,
-        37,
+        8,
+        29,
         0
       ]
     },
@@ -1708,11 +1712,11 @@
   "recent": [
     {
       "name": "kaizen-flow",
-      "pushed_at": "2026-12-30"
+      "pushed_at": "2026-12-31"
     },
     {
       "name": "FoodLister",
-      "pushed_at": "2026-12-29"
+      "pushed_at": "2026-12-31"
     },
     {
       "name": "pap-gym",
